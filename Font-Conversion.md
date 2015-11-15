@@ -1,3 +1,4 @@
+This is a preliminary early stage wiki page directly from my RA8875 pages, this display needs fonts that SHOULD BE 3 or multiple of 3 wide (I mean, any glyph inside must be 3,6,9,etc. wide!).<br>
 Conversion use **lcd-image-converter** from **Riuson** (thanks a lot man, wonderful work) that have binaries for WIN only. <b>For other OS its needed to build from source codes</b>.<br>
 ATTENTION! Fonts are copyrighted! Remember to use FREE-LICENSED fonts and do not convert Adobe or whatever that's copyrighted!<br>
 I'm using **lcd-image-converter** http://www.riuson.com/lcd-image-converter/download , you can get the last beta, download and put in your computer, sorry, only WINDOWS (if you are on mac or linux, you can use an emulator or build it from sources for your OS).<br>
